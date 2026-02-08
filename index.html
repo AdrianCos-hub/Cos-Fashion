@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>COS Fashion Store</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="logo">COS Fashion</div>
+      <nav>
+        <a href="#produk">Produk</a>
+        <a href="#tentang">Tentang</a>
+        <a href="#kontak">Kontak</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div>
+        <h1>Koleksi Baju Cewek & Cowok</h1>
+        <p>Trendy • Terjangkau • Kualitas Terbaik UMKM Lokal</p>
+        <br />
+        <button class="btn" onclick="scrollToProduk()">Lihat Produk</button>
+      </div>
+    </section>
+
+    <section id="produk">
+      <h2 class="section-title">Produk Terbaru</h2>
+
+      <div class="filter-bar">
+        <button class="filter-btn active" onclick="filterProduk('all', this)">
+          Semua
+        </button>
+        <button class="filter-btn" onclick="filterProduk('cewek', this)">
+          Cewek
+        </button>
+        <button class="filter-btn" onclick="filterProduk('cowok', this)">
+          Cowok
+        </button>
+      </div>
+
+      <div class="products">
+        <!-- CEWEK -->
+        <div
+          class="card"
+          data-kategori="cewek"
+          data-nama="Dress Casual"
+          data-harga="120000"
+        >
+          <img src="image/dress.jpg" />
+          <div class="card-content">
+            <h3>Dress Casual</h3>
+            <div class="price">Rp120.000</div>
+            <button class="btn" onclick="checkoutWA(this)">Checkout WA</button>
+          </div>
+        </div>
+
+        <div
+          class="card"
+          data-kategori="cewek"
+          data-nama="Blouse Wanita"
+          data-harga="95000"
+        >
+          <img src="image/blouse.jpg" />
+          <div class="card-content">
+            <h3>Blouse Wanita</h3>
+            <div class="price">Rp95.000</div>
+            <button class="btn" onclick="checkoutWA(this)">Checkout WA</button>
+          </div>
+        </div>
+
+        <div
+          class="card"
+          data-kategori="cewek"
+          data-nama="Hoodie Cewek"
+          data-harga="155000"
+        >
+          <img src="image/hoodie.jpg" />
+          <div class="card-content">
+            <h3>Hoodie Cewek</h3>
+            <div class="price">Rp155.000</div>
+            <button class="btn" onclick="checkoutWA(this)">Checkout WA</button>
+          </div>
+        </div>
+
+        <div
+          class="card"
+          data-kategori="cewek"
+          data-nama="Rok Plisket"
+          data-harga="88000"
+        >
+          <img
+            src="image/black-skirt-with-design-space-women-s-street-fashion.jpg"
+          />
+          <div class="card-content">
+            <h3>Rok Plisket</h3>
+            <div class="price">Rp88.000</div>
+            <button class="btn" onclick="checkoutWA(this)">Checkout WA</button>
+          </div>
+        </div>
+
+        <div
+          class="card"
+          data-kategori="cewek"
+          data-nama="Cardigan Rajut"
+          data-harga="132000"
+        >
+          <img src="image/cardigan.jpg" />
+          <div class="card-content">
+            <h3>Cardigan Rajut</h3>
+            <div class="price">Rp132.000</div>
+            <button class="btn" onclick="checkoutWA(this)">Checkout WA</button>
+          </div>
+        </div>
+
+        <!-- COWOK -->
+        <div
+          class="card"
+          data-kategori="cowok"
+          data-nama="Kemeja Pria"
+          data-harga="135000"
+        >
+          <img
+            src="image/basic-green-shirt-men-rsquo-s-fashion-apparel-studio-shoot.jpg"
+          />
+          <div class="card-content">
+            <h3>Kemeja Pria</h3>
+            <div class="price">Rp135.000</div>
+            <button class="btn" onclick="checkoutWA(this)">Checkout WA</button>
+          </div>
+        </div>
+
+        <div
+          class="card"
+          data-kategori="cowok"
+          data-nama="Kaos Pria"
+          data-harga="75000"
+        >
+          <img src="image/young-boy-with-curly-hairs-makes-thumb-up-sign.jpg" />
+          <div class="card-content">
+            <h3>Kaos Pria</h3>
+            <div class="price">Rp75.000</div>
+            <button class="btn" onclick="checkoutWA(this)">Checkout WA</button>
+          </div>
+        </div>
+
+        <div
+          class="card"
+          data-kategori="cowok"
+          data-nama="Hoodie Pria"
+          data-harga="165000"
+        >
+          <img src="image/medium-shot-man-wearing-jacket.jpg" />
+          <div class="card-content">
+            <h3>Hoodie Pria</h3>
+            <div class="price">Rp165.000</div>
+            <button class="btn" onclick="checkoutWA(this)">Checkout WA</button>
+          </div>
+        </div>
+
+        <div
+          class="card"
+          data-kategori="cowok"
+          data-nama="Jaket Denim"
+          data-harga="210000"
+        >
+          <img src="image/attractive-man-standing-floor-wearing-watch.jpg" />
+          <div class="card-content">
+            <h3>Jaket Denim</h3>
+            <div class="price">Rp210.000</div>
+            <button class="btn" onclick="checkoutWA(this)">Checkout WA</button>
+          </div>
+        </div>
+
+        <div
+          class="card"
+          data-kategori="cowok"
+          data-nama="Celana Chino"
+          data-harga="140000"
+        >
+          <img src="image/men-beige-long-sleeves-shirt-minimal-outfit.jpg" />
+          <div class="card-content">
+            <h3>Celana Chino</h3>
+            <div class="price">Rp140.000</div>
+            <button class="btn" onclick="checkoutWA(this)">Checkout WA</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="tentang">
+      <h2 class="section-title">Tentang Toko</h2>
+      <div class="about">
+        <p>
+          COS Fashion adalah UMKM yang bergerak di bidang fashion di Kota
+          Padang, menyediakan berbagai pilihan pakaian dan aksesoris dengan
+          desain trendi, kualitas terjamin, dan harga terjangkau. Kami
+          berkomitmen menghadirkan produk yang mengikuti perkembangan mode serta
+          memberikan pelayanan terbaik bagi setiap pelanggan. COS Fashion
+          mendukung produk lokal dan terus berinovasi untuk memenuhi kebutuhan
+          gaya masyarakat modern.
+        </p>
+      </div>
+    </section>
+
+    <section id="kontak">
+      <h2 class="section-title">Kontak Kami</h2>
+      <div class="contact">
+        <p>WhatsApp: 089691812245</p>
+        <p>Instagram: @adrian.cos</p>
+      </div>
+    </section>
+
+    <footer>© 2026 COS Fashion</footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
